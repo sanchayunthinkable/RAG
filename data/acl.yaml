@@ -1,0 +1,13 @@
+# First matching rule wins. Patterns are fnmatch globs on paths relative to data/corpus.
+default: [employees]
+rules:
+  - match: "public/*"
+    groups: [public]
+  - match: "engineering/*"
+    groups: [engineering]
+  - match: "hr/*"
+    groups: [hr]
+  - match: "exec/*"
+    groups: [exec]
+  - match: "legal/*"
+    groups: [legal, exec]

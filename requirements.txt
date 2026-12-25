@@ -1,0 +1,14 @@
+anthropic>=2.25
+fastapi
+uvicorn[standard]
+qdrant-client
+fastembed>=0.10
+rank-bm25
+pypdf
+python-docx
+beautifulsoup4
+pyyaml
+streamlit
+httpx
+pytest
+# optional OCR for scanned PDFs: pytesseract + system tesseract

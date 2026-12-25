@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.index/
+traces/
+evals/reports/*.json
+evals/feedback.jsonl
+evals/candidates.jsonl
+.env

@@ -1,0 +1,8 @@
+# Demo identities. Every listed user also gets the implicit "public" group.
+users:
+  guest: []
+  alice: [employees, engineering]
+  bob: [employees, hr]
+  carol: [employees, exec]
+  dana: [employees, legal]
+  admin: [employees, admin]
