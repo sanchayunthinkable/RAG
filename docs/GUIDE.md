@@ -190,7 +190,7 @@ flowchart LR
 ```bash
 # 0. setup
 uv venv .venv && uv pip install --python .venv/bin/python -r requirements.txt
-export ANTHROPIC_API_KEY=...          # or: ant auth login
+cp .env.example .env                  # set ANTHROPIC_API_KEY there (or: ant auth login)
 
 # 1. ingest the corpus (incremental, so it's safe to re-run)
 .venv/bin/python -m rag.ingest

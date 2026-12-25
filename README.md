@@ -18,7 +18,7 @@ Stack: Python, FastAPI, Qdrant (embedded), rank-bm25, fastembed (ONNX embeddings
 
 ```bash
 uv venv .venv && uv pip install --python .venv/bin/python -r requirements.txt
-export ANTHROPIC_API_KEY=...                       # or `ant auth login`
+cp .env.example .env                               # then set ANTHROPIC_API_KEY (or `ant auth login`)
 
 .venv/bin/python -m rag.ingest                     # build the index (incremental)
 .venv/bin/python -m pytest                         # offline tests incl. zero-leak test
